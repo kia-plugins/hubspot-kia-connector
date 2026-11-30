@@ -1,9 +1,10 @@
 # HubSpot connector for KIAgent
 
-Indexes a HubSpot portal into local KIAgent memory via a read-only Private
+Indexes a HubSpot portal into local [KIAgent](https://localkiagent.com/) memory via a read-only Private
 App token. Contacts, companies, sequence emails and tasks are folded into
 per-organisation **dossiers**. Deals, tickets, notes, calls, meetings, replies
 and attachments stay as individual documents.
+[Connect KIAgent to Claude or ChatGPT](https://localkiagent.com/connect).
 
 ## Install
 
